@@ -5,4 +5,4 @@ title = "Itinerant Dev Blog"
 disableKinds = ["RSS", "taxonomy", "taxonomyTerm"]
 
 [params]
-images = ["img/og-image.jpg"]
+images = ["img/itinerant-logo-square.png"]
